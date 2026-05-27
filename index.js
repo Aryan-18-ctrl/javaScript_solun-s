@@ -1751,6 +1751,223 @@ Functions can be returned from another function
 
 //!------------------------  // ** sheet 3 -------------------------------------------------
 
+// ! forEach()
+
+// let prices = [100, 250, 399, 499];
+
+// prices.forEach((elem)=>{
+
+//     console.log("₹"+ elem)
+
+// })
+
+
+
+//? -------------------------------------------------
+
+
+// let students = [
+//   { name: "Anubhav", marks: 85 },
+//   { name: "Rahul", marks: 42 },
+//   { name: "Aman", marks: 90 },
+// ];
+
+
+
+// students.forEach((elem)=>{
+
+//     if(elem.marks>50){
+//         console.log("Pass")
+//     }
+// else{
+//     console.log("Fail")
+// }
+
+
+// })
+
+
+
+
+
+//? -------------------------------------------------
+//!  2. map()
+
+// let names = ["anubhav", "rahul", "aman"];
+
+
+// let result=names.map((elem)=>{
+//     return elem.toUpperCase()
+// })
+
+// console.log(result) //["ANUBHAV", "RAHUL", "AMAN"]
+
+
+
+
+//? -------------------------------------------------
+
+
+
+// let products = [
+
+//   { name: "Laptop", price: 50000 },
+//   { name: "Phone", price: 20000 },
+// ];
+
+// let result=products.map((elem)=>{
+
+//   elem.discountPrice=elem.price-(elem.price*10/100)
+
+//   return elem
+
+// })
+
+// console.log(result)
+
+
+
+
+
+
+//? -------------------------------------------------
+// ! 3. filter()
+
+// let nums = [1,2,3,4,5,6,7,8];
+
+// let ans=nums.filter((elem)=>{
+//     return elem%2==0
+// })
+
+
+// console.log(ans)
+
+
+
+
+
+
+
+//? -------------------------------------------------
+
+
+// let users = [
+//   { name: "Anubhav", active: true },
+//   { name: "Rahul", active: false },
+//   { name: "Aman", active: true },
+// ];
+
+
+// let result=users.filter((elem)=>{
+// return elem.active===true
+
+// }
+// )
+// console.log(result)
+
+
+
+
+
+
+
+
+//? -------------------------------------------------
+// ! 4. reduce()
+
+// let nums = [10,20,30,40];
+
+
+
+// let ans=nums.reduce((accum,elem)=>{
+
+//     return accum+elem
+
+// },0)
+
+// console.log(ans)
+
+
+
+//? -------------------------------------------------
+// let fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
+// let obj={}
+// fruits.forEach((elem)=>{
+
+
+//     if(obj.hasOwnProperty(elem)){
+
+//         obj[elem]=obj[elem]+1
+//     }
+// else{
+//     obj[elem]=1
+// }
+
+
+// })
+
+// console.log(obj)
+
+
+
+//? -------------------------------------------------
+
+
+// let fruits = ["apple", "banana", "apple", "orange", "banana", "apple"];
+
+
+// let ans=fruits.reduce((accum,elem)=>{
+
+
+//       accum[elem] = (accum[elem] || 0) + 1;
+
+//     return accum;
+
+// },{})
+
+// console.log(ans)
+//? -------------------------------------------------
+// !5. find()
+
+// let nums = [20, 35, 60, 80];
+
+// let ans=nums.find((elem)=>{
+//     return elem==60
+// })
+// console.log(ans)
+
+
+//? -------------------------------------------------
+
+
+// let users = [
+//   { username: "rahul" },
+//   { username: "admin" },
+//   { username: "aman" }
+// ];
+
+
+// let result=users.find((elem)=>{
+// return elem.username=="admin"
+
+// })
+// console.log(result)
+
+
+
+
+//? -------------------------------------------------
+// ! 6. findIndex()
+// let nums = [10, 40, 90, 50];
+
+// let ans=nums.findIndex((elem)=>{
+//     return elem==90
+// })
+
+// console.log(ans) //2
+
+
+
 
 
 
@@ -1758,28 +1975,93 @@ Functions can be returned from another function
 
 
 
+// let students = [
+//   { name: "A", marks: 90 },
+//   { name: "B", marks: 30 },
+//   { name: "C", marks: 70 },
+// ];
+
+// let stud=students.findIndex((elem)=>{
+
+//     if(elem.marks<40){
+
+//         return elem
+//     }
+// })
+
+// console.log(stud)
+
+
+//? -------------------------------------------------
+// ! 7. some()
+
+// let nums = [10, 20, -5, 40];
+
+// let ans=nums.some((elem)=>{
+//     return elem<0
+// })
+
+// console.log(ans)
+
+
+
+//? -------------------------------------------------
+
+
+
+// let products = [
+
+//   { name: "Laptop", stock: 5 },
+//   { name: "Phone", stock: 0 },
+
+
+// ];
+
+// let ans=products.some((elem)=>{
+//     return elem.stock==0
+// })
+
+
+// console.log(ans)
+
+//? -------------------------------------------------
+
+// ! 8. every()
+
+
+// let nums = [10, 20, 30, 40];
+
+// let ans=nums.every((elem)=>{
+//     return elem>0
+// })
+
+// console.log(ans)  // true
+
+
+
+//? -------------------------------------------------
+
+// let students = [
+//   { name: "A", marks: 80 },
+//   { name: "B", marks: 45 },
+//   { name: "C", marks: 60 },
+// ];
+
+// let ans=students.every((elem)=>{
+
+//     return elem.marks>=40
+// })
+// console.log(ans)
 
 
 
 
 
 
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
 
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
-//? -------------------------------------------------
+
+
+
 //? -------------------------------------------------
 //? -------------------------------------------------
 //? -------------------------------------------------
